@@ -75,4 +75,4 @@ def leer_opcion():
 
 def main():
     while True:
-        print("AAAAAAAAAA")
+        print("AAAAAAAAAA")        print("")
