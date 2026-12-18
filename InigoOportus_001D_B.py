@@ -13,9 +13,9 @@ def validar_genero(genero):
 def validar_sello(sello):
     return len(sello.strip())>0
 
-def validar_lanzamiento(año_lanzamiento_str):
+def validar_lanzamiento(año_lanzamiento_int):
     try:
-        año_lanzamiento=int(año_lanzamiento_str)
+        año_lanzamiento=int(año_lanzamiento_int)
         return año_lanzamiento>0
     except ValueError:
         print("Ingrese el año en el que salio el album")
@@ -158,6 +158,8 @@ def main():
             validar_genero(genero)
             if validar_genero == 0:
                 print("Error el género no puede estar vacio")
+            año_lanzamiento=int("Ingrese el año de lanzamieno")
+            validar_lanzamiento(año_lanzamiento)
         
         elif opcion==5:
             continuar="s"
