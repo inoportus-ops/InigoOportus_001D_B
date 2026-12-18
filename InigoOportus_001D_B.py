@@ -49,15 +49,19 @@ def validar_copias(copias_int):
 
 def copias_genero(albumes, catalogo, genero):
     for albumes in range (len(albumes)):
+        print
 
 def buscar_precios(p_min, p_max, catalogo, albumes):
     for catalogos in range (len(albumes)):
+        print
 
 def buscar_codigo(albumes, codigo):
     for albumes in range (len(albumes)):
-        
+        print
     
-def actualizar_precio(cod, nuevo_precio, albumes):
+def actualizar_precio(codigo, nuevo_precio, albumes):
+    for albumes in range(len(albumes)):
+        print
 
 def leer_opcion():
     while True:
@@ -124,14 +128,15 @@ def main():
         elif opcion==3:
             continuar="s"
             while continuar=="s":
-                cod=int(input("Ingrese el codigo del album: "))
+                codigo=int(input("Ingrese el codigo del album: "))
+                buscar_codigo(albumes, codigo)
                 while True:
                     precio_int=input("Ingrese nuevo precio")
                     if validar_precio(precio_int):
                         nuevo_precio = int(precio_int)
                         break
                     print("El precio debe ser mayor a 0")
-                if actualizar_precio(cod, nuevo_precio, albumes):
+                if actualizar_precio(codigo, nuevo_precio, albumes):
                     print("Promedio actualizado")
                 else:
                     print("No se pudo actualizar el promedio")
@@ -153,5 +158,11 @@ def main():
             validar_genero(genero)
             if validar_genero == 0:
                 print("Error el género no puede estar vacio")
+        
+        elif opcion==5:
+            continuar="s"
+            while continuar=="s":
+                codigo=int(input("Ingrese el codigo del album: "))
+                buscar_codigo(albumes, codigo)
 
 main()             
